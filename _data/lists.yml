@@ -2,6 +2,9 @@
   - name: 最新一週
     repo: https://github.com/agora0/news
     site: https://agora0.github.io/news/yna
+  - name: ’26.11
+    repo: https://github.com/agora0/2611
+    site: https://agora0.github.io/2611/yna
   - name: ’26.10
     repo: https://github.com/agora0/2610
     site: https://agora0.github.io/2610/yna
@@ -220,6 +223,9 @@
   - name: 最新一週
     repo: https://github.com/agora0/news
     site: https://agora0.github.io/news/bbc
+  - name: ’26.11
+    repo: https://github.com/agora0/2611
+    site: https://agora0.github.io/2611/bbc
   - name: ’26.10
     repo: https://github.com/agora0/2610
     site: https://agora0.github.io/2610/bbc
@@ -462,6 +468,9 @@
   - name: 最新一週
     repo: https://github.com/agora0/news
     site: https://agora0.github.io/news/nyt
+  - name: ’26.11
+    repo: https://github.com/agora0/2611
+    site: https://agora0.github.io/2611/nyt
   - name: ’26.10
     repo: https://github.com/agora0/2610
     site: https://agora0.github.io/2610/nyt
@@ -719,6 +728,9 @@
   - name: 最新一週
     repo: https://github.com/agora0/news
     site: https://agora0.github.io/news/cna
+  - name: ’26.11
+    repo: https://github.com/agora0/2611
+    site: https://agora0.github.io/2611/cna
   - name: ’26.10
     repo: https://github.com/agora0/2610
     site: https://agora0.github.io/2610/cna
@@ -943,6 +955,9 @@
   - name: 最新一週
     repo: https://github.com/agora0/news
     site: https://agora0.github.io/news/dw
+  - name: ’26.11
+    repo: https://github.com/agora0/2611
+    site: https://agora0.github.io/2611/dw
   - name: ’26.10
     repo: https://github.com/agora0/2610
     site: https://agora0.github.io/2610/dw
@@ -1185,6 +1200,9 @@
   - name: 最新一週
     repo: https://github.com/agora0/news
     site: https://agora0.github.io/news/kyodo
+  - name: ’26.11
+    repo: https://github.com/agora0/2611
+    site: https://agora0.github.io/2611/kyodo
   - name: ’26.10
     repo: https://github.com/agora0/2610
     site: https://agora0.github.io/2610/kyodo
@@ -1412,6 +1430,9 @@
   - name: 最新一週
     repo: https://github.com/agora0/news
     site: https://agora0.github.io/news/rfi
+  - name: ’26.11
+    repo: https://github.com/agora0/2611
+    site: https://agora0.github.io/2611/rfi
   - name: ’26.10
     repo: https://github.com/agora0/2610
     site: https://agora0.github.io/2610/rfi
@@ -1639,6 +1660,9 @@
   - name: 最新一週
     repo: https://github.com/agora0/news
     site: https://agora0.github.io/news/rthk
+  - name: ’26.11
+    repo: https://github.com/agora0/2611
+    site: https://agora0.github.io/2611/rthk
   - name: ’26.10
     repo: https://github.com/agora0/2610
     site: https://agora0.github.io/2610/rthk
