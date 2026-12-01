@@ -1656,10 +1656,10 @@
     repo: https://github.com/agora0/2009
     site: https://agora0.github.io/2009/rfi
 
-'rthk': 
+'hk01': 
   - name: 最新一週
     repo: https://github.com/agora0/news
-    site: https://agora0.github.io/news/rthk
+    site: https://agora0.github.io/news/hk01
   - name: ’26.11
     repo: https://github.com/agora0/2611
     site: https://agora0.github.io/2611/rthk
